@@ -1,6 +1,6 @@
 {
   "name": "@proxies-sx/lucid-agents",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lucid Agents extension for Proxies.sx mobile proxies — x402 USDC micropayments, current country availability, HTTP/SOCKS5",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
